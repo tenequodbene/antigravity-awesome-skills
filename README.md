@@ -465,7 +465,6 @@ We officially thank the following contributors for their help in making this rep
 - [@PabloASMD](https://github.com/PabloASMD)
 - [@yubing744](https://github.com/yubing744)
 - [@hazemezz123](https://github.com/hazemezz123)
-- [@buzzbysolcex](https://github.com/buzzbysolcex)
 - [@BenZinaDaze](https://github.com/BenZinaDaze)
 - [@avimak](https://github.com/avimak)
 - [@antbotlab](https://github.com/antbotlab)
@@ -567,7 +566,6 @@ We officially thank the following contributors for their help in making this rep
 - [@iradoweck](https://github.com/iradoweck)
 - [@kavinduUdhara](https://github.com/kavinduUdhara)
 - [@konradbachowski](https://github.com/konradbachowski)
-- [@KyleMillion](https://github.com/KyleMillion)
 - [@liujuanjuan1984](https://github.com/liujuanjuan1984)
 - [@morsechimwai](https://github.com/morsechimwai)
 - [@sahilaghara1911](https://github.com/sahilaghara1911)
@@ -818,7 +816,6 @@ We officially thank the following contributors for their help in making this rep
 - [@best-directories](https://github.com/best-directories)
 - [@bucharitesh](https://github.com/bucharitesh)
 - [@chenyangsu](https://github.com/chenyangsu)
-- [@FeraTerra](https://github.com/FeraTerra)
 - [@gabsferreira](https://github.com/gabsferreira)
 - [@gridpin-reserve](https://github.com/gridpin-reserve)
 - [@ivoIturrieta](https://github.com/ivoIturrieta)
@@ -854,10 +851,12 @@ We officially thank the following contributors for their help in making this rep
 - [@paperandbeyond23-gif](https://github.com/paperandbeyond23-gif)
 - [@rider159159](https://github.com/rider159159)
 - [@rkmasiello](https://github.com/rkmasiello)
-- [@theluckystrike](https://github.com/theluckystrike)
 - [@tomoyaf](https://github.com/tomoyaf)
 - [@watchingyourback1](https://github.com/watchingyourback1)
 - [@yogev-nimble](https://github.com/yogev-nimble)
+- [@alexadams6ix](https://github.com/alexadams6ix)
+- [@NicolasMauro](https://github.com/NicolasMauro)
+- [@Prajeeth-12](https://github.com/Prajeeth-12)
 
 ## Star History
 
