@@ -557,7 +557,6 @@ We officially thank the following contributors for their help in making this rep
 - [@pravin-python](https://github.com/pravin-python)
 - [@adelaidasofia](https://github.com/adelaidasofia)
 - [@tellmefrankie](https://github.com/tellmefrankie)
-- [@bulkmockupsfiller-ai](https://github.com/bulkmockupsfiller-ai)
 - [@gregkonush](https://github.com/gregkonush)
 - [@Karthikeya-Meesala](https://github.com/Karthikeya-Meesala)
 - [@AnthonyFirth](https://github.com/AnthonyFirth)
@@ -833,7 +832,6 @@ We officially thank the following contributors for their help in making this rep
 - [@0xBreadguy](https://github.com/0xBreadguy)
 - [@a47968207-hash](https://github.com/a47968207-hash)
 - [@agentsvc](https://github.com/agentsvc)
-- [@aistudio12](https://github.com/aistudio12)
 - [@akii-technologies](https://github.com/akii-technologies)
 - [@alexsoyes](https://github.com/alexsoyes)
 - [@angelon000](https://github.com/angelon000)
@@ -857,6 +855,7 @@ We officially thank the following contributors for their help in making this rep
 - [@alexadams6ix](https://github.com/alexadams6ix)
 - [@NicolasMauro](https://github.com/NicolasMauro)
 - [@Prajeeth-12](https://github.com/Prajeeth-12)
+- [@joenayer](https://github.com/joenayer)
 
 ## Star History
 
